@@ -1,0 +1,4 @@
+Model,Tuned,ROC-AUC,F1 (threshold 0.5)
+Logistic Regression,yes,0.845,0.57
+Random Forest,yes,0.811,0.309
+XGBoost,no,0.795,0.505
