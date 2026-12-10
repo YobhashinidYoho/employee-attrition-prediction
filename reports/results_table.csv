@@ -1,0 +1,4 @@
+Model,CV ROC-AUC,CV F1
+Dummy (most frequent),0.5,0.0
+Logistic Regression,0.84,0.57
+Random Forest,0.82,0.34
